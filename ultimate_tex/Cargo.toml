@@ -5,7 +5,7 @@ authors = ["ScanMountGoat <>"]
 edition = "2024"
 
 [dependencies]
-gpui-kit = "0.10.0"
+gpui-kit = "1.0.0"
 rfd = "0.18.0"
 ultimate_tex_lib = { path = "../ultimate_tex_lib" }
 image_dds = { workspace = true, features = ["ddsfile", "image", "serde"] }

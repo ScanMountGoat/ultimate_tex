@@ -440,6 +440,6 @@ fn main() {
         open_window(options, cx, |window, cx| {
             cx.new(|cx| Application::new(window, cx))
         })
-        .unwrap();
+        .detach_and_log_err(cx);
     });
 }
